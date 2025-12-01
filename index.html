@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPA Калькулятор</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1 class="main-title">GPA калькулятор</h1>
+<p class="subtitle">Добавляйте курсы и оценки, чтобы отслеживать свой GPA</p>
+
+<div class="container">
+
+    <div class="stats">
+        <div class="stat-item">
+            <div class="stat-title">Текущий GPA</div>
+            <div class="stat-value" id="gpaValue">0.00</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-title">Количество кредитов</div>
+            <div class="stat-value" id="totalCredits">0</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-title">Количество курсов</div>
+            <div class="stat-value" id="totalCourses">0</div>
+        </div>
+    </div>
+
+    <h2>Шкала оценок</h2>
+
+    <div class="grade-grid">
+        <div class="grade-card"><span>95-100 баллов</span><strong> A</strong><p>4.0 </p></div>
+        <div class="grade-card"><span>90-94 баллов</span><strong> A-</strong><p>3.67 </p></div>
+        <div class="grade-card"><span>85-89 баллов</span><strong> B+</strong><p>3.33 </p></div>
+        <div class="grade-card"><span>80-84 баллов</span><strong> B</strong><p>3.0 </p></div>
+
+        <div class="grade-card"><span>75-79 баллов</span><strong> B-</strong><p>2.67 </p></div>
+        <div class="grade-card"><span>70-74 баллов</span><strong> C+</strong><p>2.33 </p></div>
+        <div class="grade-card"><span>65-69 баллов</span><strong> C</strong><p>2.0 </p></div>
+        <div class="grade-card"><span>60-64 баллов</span><strong> C-</strong><p>1.67 </p></div>
+
+        <div class="grade-card"><span>55-59 баллов</span><strong> D+</strong><p>1.33 </p></div>
+        <div class="grade-card"><span>50-54 баллов</span><strong> D</strong><p>1.0 </p></div>
+        <div class="grade-card"><span>0-49 баллов</span><strong> F</strong><p>0 </p></div>
+    </div>
+
+    <h2>Добавить курс</h2>
+
+    <div class="add-course">
+        <input id="courseName" type="text" placeholder="Название курса">
+        <input id="coursePoints" type="number" placeholder="Баллы (0-100)">
+        <input id="courseCredits" type="number" placeholder="Кредиты">
+        <button id="addBtn">+ Добавить курс</button>
+    </div>
+
+    <h2>Ваши курсы</h2>
+
+    <div class="courses-header">
+        <button class="clear-btn" id="clearAllBtn">✕ Очистить все</button>
+    </div>
+
+    <table id="coursesTable">
+        <thead>
+            <tr>
+                <th>Название курса</th>
+                <th>Баллы</th>
+                <th>Кредиты</th>
+                <th>Цифровой эквивалент</th>
+                <th>Действие</th>
+            </tr>
+        </thead>
+        <tbody id="coursesBody">
+            <!-- Динамически добавляемые строки -->
+        </tbody>
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
